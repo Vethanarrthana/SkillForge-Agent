@@ -1,0 +1,9 @@
+langchain
+chromadb
+sentence-transformers
+gradio
+openai-whisper
+pypdf
+tf-keras
+google-generativeai
+python-dotenv

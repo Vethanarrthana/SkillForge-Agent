@@ -1,0 +1,18 @@
+# Python compile caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases & storage
+chroma_db/
+
+# Local session histories & resume uploads
+interview_history.json
+*.pdf
+
+# Environment variables & secrets
+.env
+.venv/
+env/
+venv/
